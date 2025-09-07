@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muzeeb's Portfolio</title>
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left"><h3>Muzeeb's Portfolio</h3></div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact Me</a></li> 
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home"class="firstSec">
+            <div class="leftSec">
+                  <h3>Hi, I’m <span class="blue">Mohd Muzeeb.</span></h3><br>
+                  <p>
+                A passionate <span class="blue">Software Developer</span> and tech enthusiast,
+                I love building clean, efficient, and impactful digital solutions. 
+                My focus is on full-stack development and problem solving, 
+                where I turn ideas into real-world applications.
+            </p><br><br>
+                  <span id="element"></span>
+            </div>
+            <div class="rightSec">
+                <img src="T.png" alt="image">
+            </div>
+        </section>
+          <!-- ===================== ABOUT ME SECTION ===================== -->
+        <section id="about" class="about-section">
+  <div class="about-container">
+    <div class="about-img">
+      <img src="muzeeb.jpg" alt="Mohd Muzeeb">
+    </div>
+
+    <!-- About Content -->
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        Hi, I’m <strong class="blue">Mohd Muzeeb</strong>, a passionate software engineer with a love for 
+        building meaningful solutions through code. My journey started with curiosity 
+        and has grown into a deep interest in problem-solving, AI/ML, and crafting 
+        user-friendly applications. 
+      </p>
+      <p>
+        Beyond coding, I’m someone who values creativity, continuous learning, 
+        and making an impact with technology. When I’m not programming, you’ll 
+        find me exploring books, writing, or discovering new ideas.  
+      </p>
+    </div>
+  </div>
+</section>
+          <!-- ===================== Project SECTION ===================== -->
+<section id="projects" class="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-container">
+
+    <!-- Netflix Clone -->
+    <div class="project-card">
+      <h3>📺 Netflix Clone</h3>
+      <p>
+        Developed a modern Netflix-like UI with authentication and video previews.
+      </p>
+      <ul>
+        <li>Implemented reusable React components and responsive design.</li>
+        <li>Integrated Firebase for authentication & backend services.</li>
+      </ul>
+    </div>
+
+      <!-- Personal Expense Tracker -->
+      <div class="project-card">
+        <h3>💸 Personal Expense Tracker</h3>
+        <p>
+          A Python-based application to track and manage personal expenses, featuring file handling and a simple GUI.
+        </p>
+        <ul>
+          <li><strong>Skills Required:</strong> Python basics, File handling, Data structures, Tkinter</li>
+          <li><strong>Outcomes:</strong> Understands data storage and retrieval, practices organizing user input, optionally builds simple GUI.</li>
+        </ul>
+      </div>
+
+      <!-- Weather Dashboard (API-based) -->
+      <div class="project-card">
+        <h3>🌦️ Weather Dashboard (API-based)</h3>
+        <p>
+          A dynamic dashboard that fetches and displays real-time weather data using public APIs.
+        </p>
+        <ul>
+          <li><strong>Skills Required:</strong> HTML, CSS, JavaScript, Fetch API, JSON handling</li>
+          <li><strong>Outcomes:</strong> Understands API calls from front-end, displays dynamic data.</li>
+        </ul>
+      </div>
+
+      <!-- Portfolio Website -->
+      <div class="project-card">
+        <h3>🌐 Portfolio Website</h3>
+        <p>
+          A responsive multi-section website to showcase skills and projects, built and deployed using modern web technologies.
+        </p>
+        <ul>
+          <li><strong>Skills Required:</strong> HTML5, CSS3, JavaScript, Responsive Design, Git & GitHub</li>
+          <li><strong>Outcomes:</strong> Builds and deploys a responsive multi-section website to showcase skills and projects.</li>
+        </ul>
+      </div>
+
+  </div>
+</section>
+
+
+        <!-- ===================== SKILLS PRO SECTION ===================== -->
+<section id="skills" class="skillsPro">
+  <h2 class="skillsPro-title">Skills</h2>
+
+  <div class="skillsPro-grid">
+    <!-- Card 1: Languages -->
+    <article class="skill-card" data-spotlight>
+      <header class="skill-card__head">
+        <i class="fa-solid fa-code"></i>
+        <h3>Languages</h3>
+      </header>
+
+      <ul class="chip-row">
+        <li class="chip"><i class="fa-solid fa-code"></i> C</li>
+        <li class="chip"><i class="fa-brands fa-java"></i> Java</li>
+        <li class="chip"><i class="fa-brands fa-python"></i> Python</li>
+        <li class="chip"><i class="fa-brands fa-html5"></i> HTML</li>
+        <li class="chip"><i class="fa-brands fa-css3-alt"></i> CSS</li>
+        <li class="chip"><i class="fa-brands fa-js"></i> JavaScript</li>
+        <li class="chip"><i class="fa-solid fa-database"></i> SQL</li>
+      </ul>
+
+      <div class="meters">
+        <div class="radial" data-percent="75">
+          <div class="radial__inner"><span>75%</span><small>Java</small></div>
+        </div>
+        <div class="radial" data-percent="90">
+          <div class="radial__inner"><span>90%</span><small>HTML/<br>CSS/JS</small></div>
+        </div>
+          <div class="radial" data-percent="70">
+          <div class="radial__inner"><span>70%</span><small>SQL</small></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2: Frameworks / Libraries -->
+    <article class="skill-card" data-spotlight>
+      <header class="skill-card__head">
+        <i class="fa-brands fa-react"></i>
+        <h3>Frameworks & Libraries</h3>
+      </header>
+
+      <ul class="chip-row">
+        <li class="chip"><i class="fa-brands fa-react"></i> React</li>
+        <li class="chip"><i class="fa-solid fa-table"></i> Pandas</li>
+        <li class="chip"><i class="fa-solid fa-database"></i> NumPy</li>
+      </ul>
+
+      <div class="meters">
+        <div class="radial" data-percent="60">
+          <div class="radial__inner"><span>60%</span><small>React</small></div>
+        </div>
+        <div class="radial" data-percent="65">
+          <div class="radial__inner"><span>65%</span><small>Pandas</small></div>
+        </div>
+        <div class="radial" data-percent="45">
+          <div class="radial__inner"><span>45%</span><small>Numpy</small></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3: Tools -->
+    <article class="skill-card" data-spotlight>
+      <header class="skill-card__head">
+        <i class="fa-solid fa-toolbox"></i>
+        <h3>Tools & Tech</h3>
+      </header>
+
+      <ul class="chip-row">
+        <li class="chip"><i class="fa-solid fa-code-branch"></i> Git/GitHub</li>
+        <li class="chip"><i class="fa-solid fa-bug-slash"></i> DSA</li>
+        <li class="chip"><i class="fa-solid fa-robot"></i> AI / ML</li>
+
+      </ul>
+
+      <div class="meters">
+        <div class="radial" data-percent="40">
+          <div class="radial__inner"><span>40%</span><small>Git</small></div>
+        </div>
+        <div class="radial" data-percent="75">
+          <div class="radial__inner"><span>75%</span><small>DSA</small></div>
+        </div>
+         <div class="radial" data-percent="35">
+          <div class="radial__inner"><span>35%</span><small>AI/ML</small></div>
+         </div>
+      </div>
+    </article>
+  </div>
+
+  <a class="projects-cta" href="#projects"><span>View Projects</span></a>
+</section>
+
+<!-- ===================== RESUME SECTION ===================== -->
+<section id="resume" class="resume-section">
+  <h2 class="section-title">Resume</h2>
+
+  <div class="resume-timeline">
+    
+    <!-- Certifications -->
+    <div class="timeline-item">
+      <h3><i class="fa-solid fa-certificate"></i> Certifications</h3>
+      <ul>
+        <li>Machine Learning – Stanford University (Coursera)</li>
+        <li>Java Programming (Beginner to Advanced) – Udemy</li>
+        <li>Programming Fundamentals using Python – Infosys</li>
+        <li>Database Management System – Infosys</li>
+      </ul>
+    </div>
+
+    <!-- Education -->
+    <div class="timeline-item">
+      <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+      <ul>
+        <li><strong>MCA</strong>, Pranveer Institute Of Technology (2024 – Present)</li>
+        <li><strong>B.Sc.</strong>, CSJM University (2020 – 2023)</li>
+      </ul>
+    </div>
+
+    <!-- Achievements -->
+    <div class="timeline-item">
+      <h3><i class="fa-solid fa-trophy"></i> Achievements</h3>
+      <ul>
+        <li>Solved 70+ LeetCode problems</li>
+        <li>Active GitHub contributor with project showcases</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="resume-download">
+    <a href="resume.pdf" download class="btn-resume">
+      <i class="fa-solid fa-download"></i> Download Full Resume
+    </a>
+  </div>
+</section>
+
+
+    </main>
+  <footer id="contact">
+    <div class="footer-brand">
+      <strong >Muzeeb</strong>
+      <p>Student | Web Developer | Open to Opportunities</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="mailto:muzeebbaqai@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+  <a href="https://github.com/muzeeb1" target="_blank"><i class="fa-brands fa-github"></i></a>
+  <a href="https://www.linkedin.com/in/muzeeb-baqai-185946289" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+</footer>
+    <script>
+  // Animate technical progress bars when page loads
+  document.querySelectorAll(".progress").forEach(bar => {
+    let width = bar.style.width;
+    bar.style.width = "0";
+    setTimeout(() => {
+      bar.style.width = width;
+    }, 300);
+  });
+</script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+    var typed = new Typed('#element', {
+      strings: [`<p>
+                When I’m not coding, I’m probably exploring 
+                <strong class="blue">new technologies</strong>, 
+                working on side projects, or solving 
+                <strong class="blue">DSA</strong> problems to sharpen my skills.
+            </p>`],
+    typeSpeed: 10,
+    typeSpeed: 10,
+    backSpeed: 0,      
+    backDelay: 5000,   
+    smartBackspace: false,
+    fadeOut: true,     
+    loop: false
+    });
+  </script>
+  <script>
+/* ===== Skills Pro Interactions ===== */
+(function(){
+  // Cursor-follow spotlight for each card
+  document.querySelectorAll('[data-spotlight]').forEach(card=>{
+    card.addEventListener('mousemove', (e)=>{
+      const r = card.getBoundingClientRect();
+      const x = e.clientX - r.left;
+      const y = e.clientY - r.top;
+      card.style.setProperty('--mx', x+'px');
+      card.style.setProperty('--my', y+'px');
+    });
+  });
+
+  // Initialize radial meters (conic-gradient fill)
+  document.querySelectorAll('.radial').forEach(rad=>{
+    const pct = Math.max(0, Math.min(100, Number(rad.dataset.percent||0)));
+    rad.style.setProperty('--pct', pct + '%');
+  });
+})();
+</script>
+
+</body>
+</html>
